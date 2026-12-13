@@ -29,6 +29,13 @@ El diagrama se genera mediante análisis estático de los paquetes e imports Jav
 - [Ver el grafo Mermaid](assets/architecture/cip-architecture.mmd)
 - [Consultar el inventario JSON](assets/architecture/cip-architecture-inventory.json)
 
+### Explorar la arquitectura
+
+¿Quieres profundizar en cómo está construido CIP?
+
+- [Consultar el generador de arquitectura (Python)](tools/architecture/generate_inventory.py)
+- [Ver la automatización de GitHub Actions](.github/workflows/update-cip-architecture.yml)
+
 ---
 
 Encuéntrame en [LinkedIn](https://linkedin.com/in/anthony-se).
