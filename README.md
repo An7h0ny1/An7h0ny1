@@ -19,7 +19,9 @@ Ecosistema de clasificación de tickets de soporte diseñado bajo patrones de re
 #### ♟️ Chess Intelligence Platform (CIP)
 
 [Chess Intelligence Platform](https://github.com/An7h0ny1/Chess_Intelligence_Platform) conecta el entrenamiento de repertorios de aperturas con el análisis de partidas reales. Importa PGN, detecta desviaciones del repertorio, evalúa su coste con Stockfish y convierte posiciones relevantes en ejercicios de repetición espaciada con FSRS-5.
+
 <!-- CIP-3D-START -->
+
 **Explora la arquitectura generada desde el código fuente:**
 
 ![CIP architecture generated from source](assets/architecture/cip-architecture.svg)
@@ -29,11 +31,8 @@ El diagrama se genera mediante análisis estático de los paquetes e imports Jav
 - [Ver el grafo Mermaid](assets/architecture/cip-architecture.mmd)
 - [Consultar el inventario JSON](assets/architecture/cip-architecture-inventory.json)
 
-<!-- CIP-3D-START -->
-
 <!-- CIP-3D-END -->
 
 ---
 
 Encuéntrame en [LinkedIn](https://linkedin.com/in/anthony-se).
-
